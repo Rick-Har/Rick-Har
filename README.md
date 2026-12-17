@@ -1,34 +1,30 @@
 # Rick Har
 
-Studying data science, spatial information, and social psychology.  
-I identify moments where people hesitate or feel overwhelmed by decisions, and build **practical systems that make the next step clearer** through data and implementation.
+I identify moments of uncertainty and use data and prototypes to make the next step clearer.  
+人が迷う場面を見つけ、データと試作で次の一歩をわかりやすくします。
 
-データサイエンス・空間情報・社会心理学を学んでいます。  
-人が迷う場面や判断に負担がかかる場面を見つけ、**「次の一歩を選びやすくする仕組み」**をデータと実装で作っています。
+**[Open my portfolio / ポートフォリオを見る](https://rick-har.github.io/portfolio/)** · [Source repository / ソース](https://github.com/Rick-Har/portfolio)
 
----
+## Selected work / 主な制作
 
-### Selected Projects / 主な制作物（ポートフォリオ）
-Detailed descriptions, screenshots, and source code are available in [`Rikunoru/portfolio`](https://github.com/Rikunoru/portfolio).  
-詳細な説明・スクリーンショット・コードは [`Rikunoru/portfolio`](https://github.com/Rikunoru/portfolio) にまとめています。
+### UMEDA FLOW
+A Unity and C# pedestrian-guidance game prototype using a 3D city model of the area north of Osaka Station.  
+大阪駅北側の3D都市モデルを使った、Unity・C#による歩行者誘導ゲームの試作です。人数や効果はゲーム内シナリオで、現地の実測結果ではありません。
 
-* **UMEDA FLOW**
-  * A first-person pedestrian guidance game built with Unity and Project PLATEAU 3D city models of north Osaka Station (Unity / C#)
-  * 大阪駅北側の3D都市モデル（PLATEAU）を使った一人称視点の人流誘導ゲーム（Unity / C#）
+### Facility footfall modeling / 商業施設の来訪者数予測
+An exploratory Python and LightGBM modeling project using the third MLIT Geospatial Information Data Challenge.  
+第3回国土交通省 地理空間情報データチャレンジのデータを使った分析です。独立データでの検証や公式スコアはありません。
 
-* **Chayamachi Pedestrian Flow Simulation / 茶屋町・歩行者通過数予測シミュレーション**
-  * A hybrid urban mobility model integrating daily background flow and weekend visitor movement (Python / GIS)
-  * 日常背景流と休日来訪者流を統合した回遊モデル研究（Python / GIS）
+### Urban movement research / 都市の人流研究
+A research plan and prototype exploring how to distinguish everyday background movement from weekend visitors in a commercial area.  
+商業エリアの日常背景流と休日来訪者流を分けて扱う研究計画・試作です。対象地点と調査設計は検討中で、現地検証済みの成果ではありません。
 
-* **TRIP QUEST**
-  * A travel web app combining itinerary planning, budget tracking, and print-ready A4 magazine-style guides (HTML / Tailwind CSS / JS)
-  * 行程管理・予算管理・A4雑誌風しおり印刷を一体化した旅Webアプリ（HTML / Tailwind CSS / JS）
+### TRIP QUEST and Organizer OS
+Web prototypes for trip planning and group operations. The public TRIP QUEST demo is a separate rebuild; Organizer OS is a design, not a verified production deployment.  
+旅行計画と団体運営のWeb試作です。公開中のTRIP QUESTは別途再構成したデモで、Organizer OSは設計段階の内容を含み、本番運用実績を示すものではありません。
 
-* **Organizer OS / イベント・合宿幹事OS**
-  * A single-source management tool for 30-person group trips covering rosters, accounting, and roll calls (Web / Spreadsheets)
-  * 30名規模の合宿名簿・会計・点呼を単一ソースで管理する運営ツール（Web / スプレッドシート）
+## Technologies / 使用技術
 
----
+Python, pandas, NumPy, LightGBM, GIS/OSMnx, Unity/C#, Project PLATEAU, HTML/CSS/JavaScript, Google Sheets
 
-### Tech Stack / 使用技術
-`Python` `C# (Unity)` `HTML / CSS / JavaScript` `Blender` `GIS / PLATEAU` `GAS`
+Project details, research status, implementation excerpts, and limitations are documented in the [bilingual portfolio / 日英ポートフォリオ](https://rick-har.github.io/portfolio/).
